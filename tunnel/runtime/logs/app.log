@@ -1,0 +1,1 @@
+time="2024-11-22T21:56:08+08:00" level=fatal msg="<nil>" file="E:/Work/Code/go/2410/tunnel/tunnel/pkg/db/redis/redis.go:22" func=tunnel/pkg/db/redis.InitRedis
